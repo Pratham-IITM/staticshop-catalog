@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "email": "22f3001220@ds.study.iitm.ac.in",
+    "version": "2169088f"
+  },
+  "products": [
+    {"id":"prod-2169088f-001","name":"Pro Item 1","category":"books","price":107.14,"stock":140,"rating":1},
+    {"id":"prod-2169088f-002","name":"Pro Item 2","category":"clothing","price":338.75,"stock":10,"rating":2.2},
+    {"id":"prod-2169088f-003","name":"Premium Item 3","category":"books","price":42.98,"stock":46,"rating":3.4},
+    {"id":"prod-2169088f-004","name":"Basic Item 4","category":"sports","price":22.11,"stock":33,"rating":4.3},
+    {"id":"prod-2169088f-005","name":"Pro Item 5","category":"sports","price":278.03,"stock":18,"rating":2.1},
+    {"id":"prod-2169088f-006","name":"Elite Item 6","category":"clothing","price":458.84,"stock":43,"rating":3.3},
+    {"id":"prod-2169088f-007","name":"Standard Item 7","category":"home","price":127.22,"stock":13,"rating":4.7},
+    {"id":"prod-2169088f-008","name":"Pro Item 8","category":"home","price":330.57,"stock":76,"rating":4.1},
+    {"id":"prod-2169088f-009","name":"Premium Item 9","category":"home","price":230.26,"stock":112,"rating":2.8},
+    {"id":"prod-2169088f-010","name":"Elite Item 10","category":"books","price":444.94,"stock":191,"rating":4},
+    {"id":"prod-2169088f-011","name":"Pro Item 11","category":"books","price":457.11,"stock":12,"rating":3},
+    {"id":"prod-2169088f-012","name":"Elite Item 12","category":"sports","price":324.67,"stock":109,"rating":4.9},
+    {"id":"prod-2169088f-013","name":"Pro Item 13","category":"sports","price":412.41,"stock":91,"rating":4.3},
+    {"id":"prod-2169088f-014","name":"Basic Item 14","category":"books","price":457.38,"stock":108,"rating":4.1},
+    {"id":"prod-2169088f-015","name":"Elite Item 15","category":"electronics","price":360.21,"stock":176,"rating":1.4}
+  ],
+  "aggregations": {
+    "home": {
+      "count": 3,
+      "inventoryValue": 52566.30
+    }
+  }
+}
